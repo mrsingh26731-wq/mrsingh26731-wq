@@ -21,7 +21,7 @@
 # 🚀 Tech Stack
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=cpp,python,java,js,html,css,nodejs,express,mongodb,mysql,git,github,vscode,postman&perline=7"/>
+<img src="https://skillicons.dev/icons?i=cpp,python,js,html,css,nodejs,express,mongodb,mysql,git,github,vscode,postman&perline=7"/>
 </p>
 
 ---
