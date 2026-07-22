@@ -1,97 +1,94 @@
-# <h1 align="center">Hi 👋, I'm Nitin Kumar Singh</h1>
+<h1 align="center">Hi 👋, I'm Nitin Kumar Singh</h1>
 <h3 align="center">B.E. CSE (AI & ML) Student | Full Stack Developer | DSA Enthusiast</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=800&lines=Welcome+to+my+GitHub+Profile!;Full+Stack+Developer;AI+%26+ML+Student;C%2B%2B+%7C+Python+%7C+JavaScript;Always+Learning+New+Things+%F0%9F%9A%80" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&duration=3000&pause=1000&center=true&vCenter=true&width=800&lines=Welcome+to+My+GitHub!;Full+Stack+Developer;AI+%26+ML+Student;C%2B%2B+%7C+Python+%7C+JavaScript;Always+Learning+New+Things+🚀"/>
 </p>
 
 ---
 
-## 👨‍💻 About Me
+# 👨‍💻 About Me
 
 - 🎓 B.E. CSE (AI & ML) Student at **Chandigarh University**
-- 💻 Passionate about Full Stack Development and AI
-- 🌱 Currently learning **MERN Stack, Machine Learning & Deep Learning**
-- 🧠 Practicing **Data Structures & Algorithms**
-- 🚀 Love building real-world projects
-- 📫 Email: **mr.singh26731@gmail.com**
+- 💻 Passionate about **Full Stack Development**
+- 🤖 Exploring **Artificial Intelligence & Machine Learning**
+- 🌱 Currently learning **MERN Stack**
+- 🧠 Solving **Data Structures & Algorithms**
+- 🚀 Building real-world projects
 
 ---
 
-## 🛠️ Tech Stack
+# 🚀 Tech Stack
 
-### Languages
-<p>
-<img src="https://skillicons.dev/icons?i=cpp,python,js,java,html,css,sql"/>
-</p>
-
-### Frameworks & Database
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql"/>
-</p>
-
-### Tools
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman"/>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=cpp,python,java,js,html,css,nodejs,express,mongodb,mysql,git,github,vscode,postman&perline=7"/>
 </p>
 
 ---
 
-## 🚀 Featured Projects
+# 📂 Featured Projects
 
 - 🎵 MusicVerse (MERN Stack)
 - 🤖 IoT Sensor Monitoring System
-- 🎨 Color Detection System using Arduino
-- 🎮 Tug of War Game
+- 🎨 Color Detection System
+- 🎮 Tug Of War Game
 - 🌐 Responsive Web Applications
 
----
 
-## 📊 GitHub Stats
+# 🔥 GitHub Streak
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=mrsingh26731-wq&show_icons=true&theme=tokyonight" height="170"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrsingh26731-wq&layout=compact&theme=tokyonight" height="170"/>
+
+<img src="https://streak-stats.demolab.com?user=mrsingh26731-wq&theme=github-dark&hide_border=true"/>
+
 </p>
 
 ---
 
-## 🔥 GitHub Streak
+# 📫 Connect With Me
 
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=mrsingh26731-wq&theme=tokyonight"/>
-</p>
 
----
-
-## 🌐 Connect with Me
-
-<p align="left">
 <a href="mailto:mr.singh26731@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://linkedin.com/in/YOUR-LINKEDIN">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <a href="https://leetcode.com/u/NITIN_SINGH/">
 <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
+
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
 </p>
 
 ---
 
-## 👀 Profile Views
+# 👀 Profile Views
 
-<p align="left">
-<img src="https://komarev.com/ghpvc/?username=mrsingh26731-wq&label=Profile%20Views&color=0e75b6&style=flat"/>
+<p align="center">
+
+<img src="https://komarev.com/ghpvc/?username=mrsingh26731-wq&style=for-the-badge&color=blue"/>
+
 </p>
 
 ---
 
-## 💡 Quote
+# 💡 Quote
 
-> *"Code. Learn. Build. Repeat."* 🚀
+<p align="center">
 
-⭐ **If you like my work, don't forget to star my repositories!**
+> **"Code. Learn. Build. Repeat." 🚀**
+
+</p>
+
+---
+
+<p align="center">
+
+### ⭐ Thanks for visiting my profile!
+
+If you like my work, don't forget to ⭐ my repositories.
+
+</p>
